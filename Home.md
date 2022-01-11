@@ -19,10 +19,15 @@ Welcome to the phpNotes wiki!
     local
     global
     static
+
 10.A variable declared outside a function has a GLOBAL SCOPE and can only be accessed outside a function.
+
 11.A variable declared within a function has a LOCAL SCOPE and can only be accessed within that function.
+
 12.The global keyword is used to access a global variable from within a function. To do this, use the global keyword before the variables (inside the function).
+
 13.PHP also stores all global variables in an array called $GLOBALS[index]. The index holds the name of the variable. This array is also accessible from within functions and can be used to update global variables directly.
+
 14.Normally, when a function is completed/executed, all of its variables are deleted. However, sometimes we want a local variable NOT to be deleted. We need it for a further job. To do this, use the static keyword when you first declare the variable.
 
 
